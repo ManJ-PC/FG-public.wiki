@@ -10,3 +10,5 @@ Idea for content structure:
     - Frameworks
     - OS
     - Programming languages
+    - Data Bases
+    - Integrations
