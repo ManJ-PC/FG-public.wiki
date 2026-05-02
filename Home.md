@@ -3,7 +3,7 @@ Welcome to the FG-public wiki!
 Idea for content structure:
 
 - Requirements
-  - Functional
+  - [Functional](https://github.com/ManJ-PC/FG-public/wiki/Functional)
     - Scenarios
   - Non-Functional
     - Design
