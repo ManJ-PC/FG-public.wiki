@@ -8,3 +8,6 @@ schindler... ver com gpts3 quanto ficaria o valor da mensalidade com as subidas,
 Guardar cartões de visitas de viajantes , ou excel de fornecedores com o contacto 
 
 e conseguir contacto direto para enviar encomendas deles.. passar no tecidos de coimbra e ficar com contacto para revendas
+
+---
+na GC tenho muito sites interessantes em site na lista do raindrop
