@@ -22,5 +22,18 @@ Alexandre ficar com 1 to do
 
 Começar a usar o trello para assinar tasks ao meu Rodriguinho!
 
+monitirização de dados. vendas e artigos disponíveis, para colocar no site e saber o nosso stock, o que se vendem bem e o que não se vende
+
+e guia de tamanhos para , saber o que está em armazém  e que se pode vender ao cliente, o que ele pode contar!
+e sabem o que sai da loja (compras e eventualmente roubos)..
+
+e ajustar campanhas promocionais e temáticas para atrair novos clientes, exeplo feira vintage feminina, em loja física (desocupar monos, digamos assim) , coisa mais arrojandas para pessoa com personalidade ou ponto de visto estético mais estravagante ou particular!
+
+e logo  a abrir os saldos!! de preferência, estas coisas temáticas com tempo bem definido ou uma tarde isolada, pode muito bem resultar e criar um loop de interesse. Por exemplo aos sábados de manhã!- experiências destas, com coisas da bigwit etc!
+Promoção de workshops etc para gentes aprenderem, com linha e dedal .. associação com a ACIM ou centro de emprego de Mirandela!
+
+criar infraestrutura primeiro para tornar possível, vísibel, mais real, com posts de instagram etc 
+para depois conseguirmos vender/fazer business
+
 ---
 na GC tenho muito sites interessantes em site na lista do raindrop
