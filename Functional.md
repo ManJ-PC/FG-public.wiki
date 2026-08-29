@@ -18,5 +18,9 @@ não só fotos também vídeos trabalhar imagem do grupo, gerir redes sociais e
 os posts de roupa nas Galerias passar os url como novidade para o instagram etc, e colocar lá par comprar de imediato
 e opção reservar, em que a pessoa dá 30% do valor e senão quiser dá para passar para outro artigo ou ficar como voucher!!
 
+Alexandre ficar com 1 to do
+
+Começar a usar o trello para assinar tasks ao meu Rodriguinho!
+
 ---
 na GC tenho muito sites interessantes em site na lista do raindrop
