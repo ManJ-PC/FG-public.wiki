@@ -9,5 +9,7 @@ Guardar cartões de visitas de viajantes , ou excel de fornecedores com o contac
 
 e conseguir contacto direto para enviar encomendas deles.. passar no tecidos de coimbra e ficar com contacto para revendas
 
+
+fotos para o google my business - Rodirgo Task, vídeos, etc
 ---
 na GC tenho muito sites interessantes em site na lista do raindrop
