@@ -11,7 +11,12 @@ e conseguir contacto direto para enviar encomendas deles.. passar no tecidos de 
 
 
 fotos para o google my business - Rodrigo Task, vídeos, etc
+Para as Galerias Curral
 
+
+não só fotos também vídeos trabalhar imagem do grupo, gerir redes sociais e 
+os posts de roupa nas Galerias passar os url como novidade para o instagram etc, e colocar lá par comprar de imediato
+e opção reservar, em que a pessoa dá 30% do valor e senão quiser dá para passar para outro artigo ou ficar como voucher!!
 
 ---
 na GC tenho muito sites interessantes em site na lista do raindrop
