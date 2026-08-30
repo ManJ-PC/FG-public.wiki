@@ -37,3 +37,25 @@ para depois conseguirmos vender/fazer business
 
 ---
 na GC tenho muito sites interessantes em site na lista do raindrop
+
+Segurança social, rendas new inquilinos e chave Raul para mostrar loja, 5@ consigo ... levar minha avó ao notário!!, contrato caixa de correio Andrea
+Como fica em termos de APP para o telemóvel e acabar por fazer uma Trello ou algo similar para comunicação equipa interna e equipa externa! Marta inclusive .
+
+chave correio Robert,
+rendas Emanuel..., ela estará a provocá-los ...
+
+
+juntar oportunidade de outras pessoas vierem para os espaço vender os seus produtos!! 
+
+artesãos etc e possibilidade de fazer no baixo da funerária com toda a malta lá.
+
+
+retirar santos lá para trás ... toda a decoração e ficar naquele wall!
+
+
+Ou ter os dois espaços ativos!!
+
+com reforço dos Lelas de Gaia ao sábado de manhã, por exemplo e eu do outro lado 
+e descontos cliente de um lado e do outro.
+
+10 % em equivalente das compras
